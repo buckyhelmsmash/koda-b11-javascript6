@@ -12,7 +12,7 @@ console.log(parseFloatVar)
 const isNanVar = isNaN("dog")
 console.log(isNanVar)
 
-// isFinitecheck if the value is finite or not
+// isFinite check if the value is finite or not
 const isFiniteVar = isFinite(67)
 console.log(isFiniteVar)
 
@@ -146,6 +146,6 @@ const prettyJson = JSON.stringify(orderData, null, 2);
 console.log("Pretty JSON:\n", prettyJson);
 
 // 20. JSON.parse() — Convert JSON string back into a live JS object
-const parsedOrder = JSON.parse(jsonString);
+const parsedOrder = JSON.parse(prettyJson);
 console.log("Customer Name:", parsedOrder.customer.name); // "Raka Pratama"
 console.log("First Item:", parsedOrder.items[0].name);    // "Iced Matcha Latte"
